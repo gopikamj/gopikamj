@@ -1,285 +1,271 @@
-::: {align="center"}
-# 👋 Hi, I'm Gopika M J
+<!-- ===================== HEADER BANNER ===================== -->
+<div align="center">
 
-### Aspiring SOC Analyst \| Junior Security Analyst \| Blue Team Enthusiast
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3d62,100:00f5d4&height=220&section=header&text=Gopika%20M%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=SOC%20Analyst%20%7C%20Blue%20Team%20%7C%20Cybersecurity&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner"/>
 
-`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Aspiring+SOC+Analyst;Interested+in+Security+Monitoring+%26+Incident+Response;Learning+SIEM%2C+Threat+Detection+%26+Network+Security;Building+with+Python+%26+Exploring+AI" alt="Typing SVG" />`{=html}
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&lines=%3E+SOC+Analyst+%7C+Security+Monitoring;%3E+Incident+Response+%26+Threat+Detection;%3E+SIEM+%26+Log+Analysis;%3E+VAPT+%7C+Ethical+Hacking+Enthusiast;%3E+Python+Developer+%7C+AI+%26+ML+Explorer;%3E+Open+to+Full-Time+Opportunities" alt="Typing Animation" />
+</a>
 
-```{=html}
-<p>
-```
-`<a href="https://www.linkedin.com/in/gopika-m-j-2a991b268/">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>`{=html}
-`</a>`{=html} `<a href="mailto:gopikamj2005@gmail.com">`{=html}
-`<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>`{=html}
-`</a>`{=html} `<a href="https://github.com/gopikamj">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>`{=html}
-`</a>`{=html}
-```{=html}
-</p>
-```
-`<img src="https://komarev.com/ghpvc/?username=gopikamj&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS" alt="Profile views"/>`{=html}
+<br/>
 
-📍 Kerala, India   •   🎯 Open to full-time opportunities
-:::
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-00f5d4?style=for-the-badge&logo=target&logoColor=0d1117&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/ROLE-SOC%20ANALYST-0a84ff?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/LOCATION-INDIA-ff6b6b?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0d1117"/>
 
-------------------------------------------------------------------------
+<br/><br/>
 
-## 🧑‍💻 About Me
+<a href="https://www.linkedin.com/in/gopika-m-j-2a991b268/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:gopikamj2005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-ea4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/gopikamj"><img src="https://img.shields.io/badge/GitHub-gopikamj-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=gopikamj&label=Profile%20Views&color=00f5d4&style=flat-square" alt="Profile Views"/>
 
-I'm a **Computer Science graduate** with a strong interest in
-cybersecurity, particularly **Security Operations (SOC), Blue Team
-operations, threat detection, and incident response**.
+</div>
 
-I'm currently developing my cybersecurity knowledge through structured
-training and hands-on learning. I enjoy understanding how systems and
-networks work, identifying potential security weaknesses, analysing
-suspicious activity, and learning how security teams detect and respond
-to threats.
+---
 
-Alongside cybersecurity, I have experience working with Python and
-Django and an interest in applying AI and machine learning to practical
-problems.
+## 👩‍💻 `whoami`
 
--   🎓 B.Tech in Computer Science and Engineering (2022--2026)
--   🛡️ Currently pursuing OCSP training at Offenso Hackers Academy
--   🔎 Interested in SIEM, log analysis, security monitoring, and
-    incident response
--   🐧 Exploring Windows and Linux security, networking, and
-    vulnerability assessment
--   🐍 Familiar with Python, SQL, and Django-based development
--   🚀 Open to entry-level opportunities in SOC, Blue Team, and
-    cybersecurity
+```bash
+$ whoami
+gopika_mj
 
-**Career interests:** SOC Analyst (L1) · Junior Security Analyst ·
-Security Operations Analyst · Cybersecurity Analyst · Threat Monitoring
-Analyst · Junior Incident Response Analyst
+$ cat about.txt
+A Computer Science graduate interested in cybersecurity, Python development
+and exploring how technology can solve real-world problems.
 
-------------------------------------------------------------------------
-
-## 🎯 Areas of Interest
-
-::: {align="center"}
-  -----------------------------------------------------------------------
-   Blue Team & Security     Offensive Security    Development & Emerging
-        Operations                                         Tech
-  ----------------------- ----------------------- -----------------------
-      SOC Operations               VAPT             Python Development
-
-    SIEM & Log Analysis       Ethical Hacking             Django
-
-     Threat Detection          Web Security        AI & Machine Learning
-
-     Incident Response         API Security           Computer Vision
-
-    Network Monitoring         Vulnerability            Automation
-                                Assessment        
-  -----------------------------------------------------------------------
-:::
-
-------------------------------------------------------------------------
-
-## 🛡️ Cybersecurity Knowledge & Skills
-
-I'm continuously strengthening my practical understanding of the
-following areas:
-
-### 🔵 Blue Team & SOC Operations
-
--   SIEM fundamentals and log analysis
--   Security monitoring and alert investigation
--   Incident response fundamentals
--   Threat detection and threat intelligence
--   Network traffic analysis
--   Security event identification and analysis
-
-### 🌐 Network & System Security
-
--   Networking fundamentals and TCP/IP
--   Network security concepts
--   Windows and Linux security
--   Endpoint security fundamentals
--   Vulnerability management
--   System and service enumeration
-
-### 🔴 Offensive Security
-
--   Vulnerability Assessment and Penetration Testing (VAPT)
--   Web application security
--   API security testing
--   OWASP Top 10 concepts
--   Reconnaissance and network scanning
--   Security testing methodologies
-
-------------------------------------------------------------------------
-
-## 🧰 Tech Stack & Tools
-
-### Programming & Development
-
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=python,c,django,html,css,js" alt="Programming and development skills"/>`{=html}
-```{=html}
-</p>
-```
-### Databases & Platforms
-
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,git,github" alt="Databases and platforms"/>`{=html}
-```{=html}
-</p>
-```
-### Operating Systems & Security Tools
-
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=linux,kali,windows,docker" alt="Operating systems and tools"/>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite"/>`{=html}
-`<img src="https://img.shields.io/badge/Nmap-214478?style=flat-square&logo=linux&logoColor=white" alt="Nmap"/>`{=html}
-`<img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk"/>`{=html}
-`<img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" alt="VirtualBox"/>`{=html}
-```{=html}
-</p>
-```
-### AI & Computer Vision
-
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=opencv,tensorflow,keras" alt="AI and computer vision tools"/>`{=html}
-`<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLOv8"/>`{=html}
-```{=html}
-</p>
+$ cat status.txt
+[+] Currently     : Training in OCSP @ Offenso Hackers Academy
+[+] Open to       : Full-time opportunities (SOC / Blue Team roles)
+[+] Mission       : Detect. Investigate. Respond. Protect.
 ```
 
-------------------------------------------------------------------------
+---
+
+## 🎯 Roles I'm Targeting
+
+<div align="center">
+
+| 🛡️ Primary Role | 🔍 Related Positions |
+|:---:|:---:|
+| **SOC Analyst (L1 / L2)** | Security Operations Center Analyst |
+| **Incident Response** | Incident Responder / Cyber Incident Analyst |
+| **Threat Detection** | Threat Detection Analyst / Detection Engineer (Junior) |
+| **Threat Intelligence** | Threat Intelligence Analyst (Junior) |
+| **Monitoring & Alerting** | Security Monitoring Analyst / Cyber Defense Analyst |
+| **Vulnerability Management** | Vulnerability Analyst / VAPT Associate |
+| **Offensive Security** | Junior Penetration Tester / Ethical Hacker |
+| **Security Engineering** | Information Security Analyst / Cybersecurity Analyst |
+
+</div>
+
+---
+
+## 🔭 Focus Areas
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/🔵_Blue_Team_/_SOC-0a84ff?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/🛡️_Cybersecurity-00f5d4?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/🕵️_VAPT_/_Ethical_Hacking-ff6b6b?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/🐍_Python_Development-ffd43b?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/🤖_AI_%26_Machine_Learning-b388ff?style=for-the-badge&labelColor=0d1117"/>
+
+</div>
+
+---
+
+## 🧠 Core Skills
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔵 Blue Team / SOC
+- 📊 **SIEM & Log Analysis**
+- 🚨 **Security Monitoring & Alert Investigation**
+- 🔥 **Incident Response**
+- 🕵️ **Threat Detection & Threat Intelligence**
+
+</td>
+<td width="50%" valign="top">
+
+### 🛠️ Infrastructure Security
+- 🌐 **Network Security**
+- 💻 **Endpoint Security**
+- 🔎 **Vulnerability Management**
+- 🐧 **Windows & Linux Security**
+- 📡 **Network Traffic Analysis**
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+**Languages & Scripting**
+
+<img src="https://skillicons.dev/icons?i=py,bash,c,cpp,java,html,css,js&theme=dark" />
+
+**Operating Systems & Tools**
+
+<img src="https://skillicons.dev/icons?i=linux,kali,windows,git,github,vscode,postman&theme=dark" />
+
+**Data, AI & ML**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,mysql,sqlite&theme=dark" />
+
+</div>
+
+---
 
 ## 🚀 Featured Projects
 
-### 1. AI-Based Intelligent Visitor Monitoring System
+<div align="center">
 
-An AI-powered visitor monitoring solution designed to improve security
-in restricted areas by identifying known and unknown visitors, detecting
-potential threats, and generating alerts.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Key features** - Face recognition to distinguish known and unknown
-visitors - Blacklist-based face monitoring - Weapon detection using a
-YOLOv8 model - Facial emotion recognition using a deep-learning model -
-Automated email and Firebase alerts - Buzzer and LED-based alert
-mechanism
+### 🤖 AI-Based Intelligent Visitor Monitoring System
 
-**Technology stack:** Python · Django · OpenCV · YOLOv8 · Keras ·
-TensorFlow · SQLite · Firebase
+An intelligent monitoring solution that applies **AI and computer vision** to track, identify and log visitors, improving security and automating access awareness.
 
-🔗 **Repository:** [AI-Based Intelligent Visitor Monitoring
-System](https://github.com/gopikamj/visitor-monitoring-system)
+**Highlights**
+- 🎯 AI-driven visitor detection and monitoring
+- 📝 Automated logging of visitor activity
+- 🔐 Security-focused design
 
-### 2. Online Newspaper Advertisement Booking System
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![AI/ML](https://img.shields.io/badge/AI%2FML-b388ff?style=flat-square)
 
-A web-based application developed to support the online booking and
-management of newspaper advertisements.
+[![View Repo](https://img.shields.io/badge/View%20Repository-00f5d4?style=for-the-badge&logo=github&logoColor=0d1117)](https://github.com/gopikamj)
 
-**My contribution** - Worked on the database module. - Contributed to
-advertisement booking functionality. - Worked on database integration
-for the application.
+</td>
+<td width="50%" valign="top">
 
-**Technology:** Add the exact framework, language, and database details
-here once confirmed.
+### 📰 Online Newspaper Advertisement Booking System
 
-🔗 Repository link: To be added
+A web-based platform that simplifies **booking newspaper advertisements online**, handling ad submission, scheduling and management in one place.
 
-------------------------------------------------------------------------
+**Highlights**
+- 🗂️ End-to-end ad booking workflow
+- 👥 User and admin management
+- 💾 Database-backed storage
 
-## 🎓 Education & Training
+![Web](https://img.shields.io/badge/Web%20App-0a84ff?style=flat-square)
+![Database](https://img.shields.io/badge/Database-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### Bachelor of Technology -- Computer Science and Engineering
+[![View Repo](https://img.shields.io/badge/View%20Repository-00f5d4?style=for-the-badge&logo=github&logoColor=0d1117)](https://github.com/gopikamj)
 
-**Adi Shankara Institute of Engineering and Technology**\
-2022 -- 2026
+</td>
+</tr>
+</table>
 
--   CGPA: **8.75 / 10**
--   First Class with Distinction
+</div>
 
-### Cybersecurity Training -- OCSP
+---
 
-**Offenso Hackers Academy** · In Progress
+## 🏅 Certifications & Achievements
 
-Current learning areas include:
+<div align="center">
 
--   Networking and Microsoft technologies
--   Offensive security fundamentals
--   Network, web, and API penetration testing
--   Mobile application security testing
--   Active Directory security
--   SOC practices and security monitoring
--   Prompt injection and emerging security concepts
+| 🎖️ Certification | 🏫 Issuer | 📌 Status |
+|:---:|:---:|:---:|
+| **OCSP** – Offenso Certified Security Professional | Offenso Hackers Academy | 🟡 Training in Progress |
 
-------------------------------------------------------------------------
+</div>
 
-## 📜 Certifications & Achievements
+---
 
--   **OCSP -- Offenso Hackers Academy:** Cybersecurity training in
-    progress.
--   **ICIET 2026:** Research paper on the AI-Based Intelligent Visitor
-    Monitoring System accepted with minor revisions.
--   **Rajyapuraskar Award:** Scouts and Guides achievement.
+## 📈 Currently Working On
 
-------------------------------------------------------------------------
+```diff
++ Building hands-on SOC skills: log analysis, alert triage and investigation
++ Practicing incident response workflows and threat detection
++ Learning VAPT and ethical hacking methodologies
++ Strengthening Python for security automation
+! Next goal: land a full-time SOC Analyst role
+```
 
-## 📊 GitHub Statistics
+---
 
-::: {align="center"}
-`<img height="180" src="https://github-readme-stats.vercel.app/api?username=gopikamj&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Gopika's GitHub statistics"/>`{=html}
+## 🎯 SOC Analyst Workflow
 
-`<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gopikamj&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>`{=html}
+```mermaid
+flowchart LR
+    A[📡 Monitor] --> B[🚨 Detect]
+    B --> C[🔎 Investigate]
+    C --> D[⚖️ Triage]
+    D --> E[🔥 Respond]
+    E --> F[📝 Document]
+    F --> A
+    style A fill:#0a3d62,stroke:#00f5d4,color:#fff
+    style B fill:#0a3d62,stroke:#00f5d4,color:#fff
+    style C fill:#0a3d62,stroke:#00f5d4,color:#fff
+    style D fill:#0a3d62,stroke:#00f5d4,color:#fff
+    style E fill:#0a3d62,stroke:#00f5d4,color:#fff
+    style F fill:#0a3d62,stroke:#00f5d4,color:#fff
+```
 
-`<br/>`{=html}
+---
 
-`<img src="https://streak-stats.demolab.com?user=gopikamj&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>`{=html}
-:::
+## 📊 GitHub Stats
 
-------------------------------------------------------------------------
+<div align="center">
 
-## 🌱 Currently Learning & Improving
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=gopikamj&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=00f5d4&text_color=c9d1d9&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gopikamj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9" />
 
--   Building a stronger foundation in SOC operations and security
-    monitoring
--   Understanding SIEM workflows and investigating security alerts
--   Improving network traffic analysis and threat detection skills
--   Practising Windows and Linux security concepts
--   Strengthening Python and scripting fundamentals
--   Exploring the intersection of AI and cybersecurity
+</div>
 
-------------------------------------------------------------------------
+### 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=gopikamj&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5d4&fire=ff6b6b&currStreakLabel=00f5d4" alt="GitHub Streak" />
+
+</div>
+
+### 📅 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gopikamj&bg_color=0d1117&color=00f5d4&line=0a84ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
+
+</div>
+
+---
 
 ## 🤝 Let's Connect
 
-I'm open to connecting with cybersecurity professionals, developers,
-recruiters, and fellow learners. I'm especially interested in
-entry-level opportunities where I can contribute, learn from experienced
-teams, and grow in cybersecurity.
+<div align="center">
 
-::: {align="center"}
-`<a href="https://www.linkedin.com/in/gopika-m-j-2a991b268/">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Gopika%20M%20J-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>`{=html}
-`</a>`{=html} `<a href="mailto:gopikamj2005@gmail.com">`{=html}
-`<img src="https://img.shields.io/badge/Gmail-gopikamj2005%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>`{=html}
-`</a>`{=html} `<a href="https://github.com/gopikamj">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-gopikamj-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>`{=html}
-`</a>`{=html}
+I'm actively looking for **full-time opportunities** in **SOC, Blue Team and Cybersecurity** roles.
+If you have an opening or want to talk security, reach out.
 
-`<br/>`{=html}`<br/>`{=html}
+<br/>
 
-**"Stay curious. Keep learning. Build, break, analyse, and secure."**
-:::
+<a href="https://www.linkedin.com/in/gopika-m-j-2a991b268/"><img src="https://img.shields.io/badge/LinkedIn-Gopika%20M%20J-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:gopikamj2005@gmail.com"><img src="https://img.shields.io/badge/Gmail-gopikamj2005@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+```text
+┌──────────────────────────────────────────────────┐
+│  "Security is not a product, but a process."     │
+└──────────────────────────────────────────────────┘
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,50:0a3d62,100:0d1117&height=120&section=footer" width="100%" alt="Footer"/>
+
+</div>
